@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🩺 Diabetes Risk Predictor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🩺 Early Stage Diabetes Risk Predictor</h1>
+    <p class="subtitle">Fill in your details below to predict your diabetes risk.</p>
+
+    <form id="riskForm">
+      <div class="form-grid">
+        <label>Age:</label>
+        <input type="number" name="Age" required placeholder="Enter your age">
+
+        <label>Gender:</label>
+        <select name="Gender" required>
+          <option value="">Select</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select>
+
+        <label>Polyuria:</label> <div class="toggle" data-name="Polyuria"></div>
+        <label>Polydipsia:</label> <div class="toggle" data-name="Polydipsia"></div>
+        <label>Sudden Weight Loss:</label> <div class="toggle" data-name="sudden weight loss"></div>
+        <label>Weakness:</label> <div class="toggle" data-name="weakness"></div>
+        <label>Polyphagia:</label> <div class="toggle" data-name="Polyphagia"></div>
+        <label>Genital Thrush:</label> <div class="toggle" data-name="Genital thrush"></div>
+        <label>Visual Blurring:</label> <div class="toggle" data-name="visual blurring"></div>
+        <label>Itching:</label> <div class="toggle" data-name="Itching"></div>
+        <label>Irritability:</label> <div class="toggle" data-name="Irritability"></div>
+        <label>Delayed Healing:</label> <div class="toggle" data-name="delayed healing"></div>
+        <label>Partial Paresis:</label> <div class="toggle" data-name="partial paresis"></div>
+        <label>Muscle Stiffness:</label> <div class="toggle" data-name="muscle stiffness"></div>
+        <label>Alopecia:</label> <div class="toggle" data-name="Alopecia"></div>
+        <label>Obesity:</label> <div class="toggle" data-name="Obesity"></div>
+      </div>
+
+      <button type="submit">Predict Risk</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

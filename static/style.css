@@ -1,0 +1,95 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #c8e6c9, #a5d6a7);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 850px;
+  background: white;
+  margin: 60px auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+h1 {
+  color: #2e7d32;
+  font-size: 1.9em;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1em;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 20px;
+  text-align: left;
+}
+
+input, select {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+.toggle {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 4px;
+  cursor: pointer;
+  background-color: #f0f0f0;
+}
+
+.toggle span {
+  flex: 1;
+  text-align: center;
+  padding: 6px 0;
+  border-radius: 16px;
+  transition: all 0.3s;
+}
+
+.toggle span.active {
+  background-color: #43a047;
+  color: white;
+}
+
+button {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1em;
+  margin-top: 25px;
+}
+
+button:hover {
+  background-color: #1b5e20;
+}
+
+#result {
+  margin-top: 25px;
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #2e7d32;
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
